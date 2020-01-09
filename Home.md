@@ -1,4 +1,4 @@
-# Home
+# Introduction
 As described in README.MD before, we decide to remove api link when we deploy to Github. Therefore, there is no need to input username.
 
 ## UML Diagram
